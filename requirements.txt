@@ -2,3 +2,6 @@ matplotlib
 pandas
 numpy
 ipykernel
+plotly
+nbformat
+notebook
